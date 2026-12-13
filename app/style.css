@@ -1,0 +1,168 @@
+.demo {
+  font:
+    15px/1.5 Arial,
+    sans-serif;
+  min-height: 460px;
+  padding: 5%;
+  box-sizing: border-box;
+  container-type: inline-size;
+}
+.demo * {
+  box-sizing: border-box;
+}
+.demo header,
+.demo footer,
+.demo button,
+.demo form,
+.metrics {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.demo header {
+  font-size: 22px;
+  font-weight: 700;
+  border-bottom: 1px solid #8884;
+  padding-bottom: 16px;
+}
+.demo small {
+  font: 14px Arial;
+  opacity: 0.7;
+}
+.demo button,
+.demo input,
+.demo select {
+  cursor: pointer;
+  border: 1px solid #8885;
+  border-radius: 9px;
+  color: inherit;
+  background: transparent;
+  padding: 8px 13px;
+  font: 14px Arial;
+}
+.demo button:hover {
+  opacity: 0.75;
+}
+.demo input {
+  width: 0;
+  flex: 1;
+  cursor: text;
+}
+.demo form,
+.metrics {
+  margin: 22px 0;
+}
+.demo header button,
+.metrics select,
+.relay footer button:last-child {
+  margin-left: auto;
+}
+.demo footer span {
+  margin-right: auto;
+}
+.demo footer {
+  padding: 8px 0;
+}
+.demo h3 {
+  font-size: 18px;
+  margin: 20px 0 6px;
+}
+.prints,
+.lanes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4%;
+}
+.relay {
+  background: #f3f5fa;
+  color: #1c2333;
+}
+.relay header svg {
+  color: #594dd7;
+}
+.relay form button {
+  background: #5143c8;
+  color: white;
+}
+.lanes {
+  gap: 2%;
+}
+.lanes b:before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #a1a6ba;
+  margin-right: 6px;
+}
+.lanes > div:nth-child(2) b:before {
+  background: #f6a824;
+}
+.lanes > div:last-child b:before {
+  background: #34b984;
+}
+.lanes article {
+  background: white;
+  box-shadow: 0 2px 6px #14193210;
+  border-radius: 12px;
+  padding: 14px 10px 3px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+.lanes footer {
+  gap: 1px;
+}
+.lanes button {
+  padding: 5px;
+  border: 0;
+}
+.lanes button:hover {
+  background: #e5e4ff;
+}
+.lanes svg {
+  width: 16px;
+  height: 16px;
+}
+@container (max-width:470px) {
+  .lanes {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .prints {
+    grid-template-columns: 1fr 1fr;
+  }
+  .metrics {
+    gap: 4%;
+  }
+  .demo button,
+  .demo select {
+    padding: 8px;
+  }
+  .demo small {
+    font-size: 12px;
+  }
+  .demo form {
+    gap: 4px;
+  }
+}
+
+body {
+  background: #c8cee0;
+  margin: 0;
+  padding: 5vw 2vw;
+  font: 16px Arial;
+}
+main {
+  max-width: 860px;
+  margin: auto;
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px #0002;
+}
+p {
+  padding: 12px;
+  margin: 0;
+  text-align: center;
+}
