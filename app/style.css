@@ -168,6 +168,8 @@ p {
 }
 
 main > [role="status"] {
+  background: #f3f5fa;
+  color: #5143c8;
   min-height: 24px;
   font: 14px/24px system-ui;
   text-align: center;
